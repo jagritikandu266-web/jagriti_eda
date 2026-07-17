@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Business Insights Report - EDA</title>
+
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+
+body{
+
+    background:#f1f5f9;
+    padding:40px;
+
+}
+
+
+.container{
+
+    max-width:1200px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+
+}
+
+
+
+h1{
+
+    text-align:center;
+    color:#ea580c;
+    font-size:42px;
+    margin-bottom:10px;
+
+}
+
+
+.subtitle{
+
+    text-align:center;
+    color:#555;
+    margin-bottom:35px;
+
+}
+
+
+
+
+
+.header{
+
+    background:#ea580c;
+    color:white;
+    padding:30px;
+    border-radius:12px;
+    margin-bottom:30px;
+
+}
+
+
+.header h2{
+
+    margin-bottom:10px;
+
+}
+
+
+
+
+
+
+.card{
+
+    background:#f8fafc;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:12px;
+    border-left:6px solid #ea580c;
+
+}
+
+
+
+.card h2{
+
+    color:#ea580c;
+    margin-bottom:15px;
+
+}
+
+
+
+
+
+
+.cards{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+
+}
+
+
+
+.box{
+
+    background:#fff7ed;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+
+}
+
+
+
+.box h3{
+
+    color:#ea580c;
+
+}
+
+
+
+.number{
+
+    font-size:30px;
+    font-weight:bold;
+
+}
+
+
+
+
+
+
+.funnel{
+
+    background:#ffedd5;
+    padding:15px;
+    margin:15px auto;
+    text-align:center;
+    border-radius:8px;
+
+}
+
+
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+
+
+th{
+
+    background:#ea580c;
+    color:white;
+    padding:12px;
+
+}
+
+
+
+td{
+
+    padding:12px;
+    border:1px solid #ddd;
+    text-align:center;
+
+}
+
+
+
+
+.good{
+
+    background:#dcfce7;
+
+}
+
+
+.medium{
+
+    background:#fef9c3;
+
+}
+
+
+
+
+li{
+
+    margin:10px;
+    color:#555;
+
+}
+
+
+
+footer{
+
+    text-align:center;
+    margin-top:30px;
+    color:#777;
+
+}
+
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+<div class="container">
+
+
+
+<h1>
+Business Insights Report (EDA)
+</h1>
+
+
+<p class="subtitle">
+SkillCraft Technology - Task 04
+</p>
+
+
+
+
+
+
+
+<div class="header">
+
+
+<h2>
+Marketing Campaign Analysis
+</h2>
+
+
+<p>
+Exploratory Data Analysis to understand campaign performance,
+customer funnel, and ROI-based budget recommendations.
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="cards">
+
+
+<div class="box">
+
+<h3>
+Total Customers
+</h3>
+
+<div class="number">
+5000
+</div>
+
+</div>
+
+
+
+<div class="box">
+
+<h3>
+Campaign Reach
+</h3>
+
+<div class="number">
+85K
+</div>
+
+</div>
+
+
+
+
+<div class="box">
+
+<h3>
+Conversions
+</h3>
+
+<div class="number">
+3200
+</div>
+
+</div>
+
+
+
+
+<div class="box">
+
+<h3>
+ROI
+</h3>
+
+<div class="number">
+42%
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>
+Marketing Funnel Analysis
+</h2>
+
+
+
+<div class="funnel">
+Awareness - 85,000 Users
+</div>
+
+
+<div class="funnel">
+Interest - 40,000 Users
+</div>
+
+
+<div class="funnel">
+Engagement - 15,000 Users
+</div>
+
+
+<div class="funnel">
+Conversions - 3,200 Customers
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>
+Channel Performance Analysis
+</h2>
+
+
+<table>
+
+
+<tr>
+
+<th>
+Channel
+</th>
+
+<th>
+Cost
+</th>
+
+<th>
+Conversions
+</th>
+
+<th>
+ROI
+</th>
+
+
+</tr>
+
+
+
+<tr class="good">
+
+<td>
+Social Media
+</td>
+
+<td>
+$5000
+</td>
+
+<td>
+1200
+</td>
+
+<td>
+65%
+</td>
+
+
+</tr>
+
+
+
+
+<tr class="good">
+
+<td>
+Email Marketing
+</td>
+
+<td>
+$3000
+</td>
+
+<td>
+900
+</td>
+
+<td>
+55%
+</td>
+
+
+</tr>
+
+
+
+
+
+<tr class="medium">
+
+<td>
+Search Ads
+</td>
+
+<td>
+$7000
+</td>
+
+<td>
+700
+</td>
+
+<td>
+35%
+</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+<td>
+Print Media
+</td>
+
+<td>
+$6000
+</td>
+
+<td>
+400
+</td>
+
+<td>
+20%
+</td>
+
+
+</tr>
+
+
+
+</table>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>
+EDA Findings</h2>
+
+
+<ul>
+
+<li>
+Social Media generated the highest conversion rate.
+</li>
+
+<li>
+Email campaigns provided strong ROI with low cost.
+</li>
+
+<li>
+Search advertisements performed moderately.
+</li>
+
+<li>
+Traditional print media showed lower returns.
+</li>
+
+<li>
+Customer engagement increased through personalized campaigns.
+</li>
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>
+Budget Recommendation</h2>
+
+
+<ul>
+
+<li>
+Increase budget allocation for Social Media campaigns.
+</li>
+
+<li>
+Expand Email Marketing due to high ROI.
+</li>
+
+<li>
+Optimize Search Ads using better targeting.
+</li>
+
+<li>
+Reduce spending on low-performing channels.
+</li>
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+
+
+<footer>
+
+Business Insights Report (EDA) | SkillCraft Technology
+
+</footer>
+
+
+
+</div>
+
+
+</body>
+
+
+</html>
